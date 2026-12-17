@@ -1,7 +1,7 @@
 
-# Real-Time Self-Stabilizing 2-Axis Gimbal Using STM32
+# Real-Time Self-Stabilizing 2-Axis Gimbal Platform Using STM32
 
-A real-time 2-axis gimbal stabilization system built using the STM32F401CCU6 microcontroller and MPU6050 motion sensor. The system continuously estimates orientation and controls two servo motors to compensate for changes in tilt along the roll and pitch axes.
+A real-time 2-axis gimbal stabilization platform built using the STM32F401CCU6 microcontroller and MPU6050 motion sensor. The system continuously estimates orientation and controls two servo motors to compensate for changes in tilt along the roll and pitch axes.
 
 ## Demo
 
