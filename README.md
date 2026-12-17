@@ -6,9 +6,6 @@ A real-time 2-axis gimbal stabilization system built using the STM32F401CCU6 mic
 ## Demo
 
 Watch the complete working demonstration of the 2-axis self-stabilizing gimbal.
-
-[![Watch Gimbal Demo](https://img.shields.io/badge/Watch-Demo-red?style=for-the-badge&logo=google-drive)](https://drive.google.com/file/d/1GRAr2K1Y-1xuRwT7WsYo3qPoAWXG3gUK/view?usp=sharing)
-
 [**Click here to watch the demo video on Google Drive**](https://drive.google.com/file/d/1GRAr2K1Y-1xuRwT7WsYo3qPoAWXG3gUK/view?usp=sharing)
 
 ## Overview
